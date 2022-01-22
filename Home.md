@@ -1,4 +1,3 @@
-# Getting started
 This is the central repository for library reporting documentation at CU. Please see the [readme](../tree/main) for tips on getting started.
 
 # Current reports
