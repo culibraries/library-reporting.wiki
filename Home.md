@@ -4,6 +4,7 @@ This is the central repository for library reporting documentation at CU. Please
 
 | Name | Description | Priority | Status |
 | --------- | ----------- | --- | --- |
-| Example report | This is just an example report which shows how to create a [hyperlink](/wiki/example-report) to its wiki page. | P1 | Done | 
+| Example report | This is just an example report which shows how to create a [hyperlink](/wiki/example-report) to its wiki page. | P1 | Done |
+| Course Reserves | [Course Reserves Report](/wiki/Issue-33:-Open-Reserves-Titles-List | P1| In Progress|
 
 See [markdown guide](https://www.markdownguide.org/) to get to know markdown.
