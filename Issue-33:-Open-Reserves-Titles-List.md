@@ -7,6 +7,9 @@ There are currently no FOLIO Analytics reports or derived tables that we can fal
 Stakeholders:
 - Reserves Pod (Amber Thompson (Norlin), Katerina Allmendinger (Music), Chris Lovejoy (Business), Theresa Ortega (Engineering) and David Carr (Earth Sciences)
 
+Requirements
+ - FILTER by Location, Course, Instructor, Start/End Dates
+
 MetaDB: 
 The Courses App currently deposits information into the following MetaDB schema: folio_courses. There are separate tables for
 - courses
