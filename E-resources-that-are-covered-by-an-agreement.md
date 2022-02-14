@@ -5,3 +5,4 @@ FOLIO Analytics SQL Query: https://github.com/folio-org/folio-analytics/blob/mai
 Notes: 
 - Getting error when attempting to run sample query:  SQL Error [42702]: ERROR: column reference "res_name" is ambiguous
   Position: 1722 
+- This is tied to issue #35.
