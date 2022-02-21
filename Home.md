@@ -1,5 +1,10 @@
 This is the central repository for library reporting documentation at CU. Please see the [readme](../tree/main) for tips on getting started.
 
+# Exploring FOLIO
+A lot of the work we need to do involves looking at the functionality that FOLIO has available. There are several ways to do this:
+* Our FOLIO instance - (doesn't yet have LDP) but will have a lot of the mappings between Sierra and FOLIO as data migration goes forward.
+* [The FOLIO snapshot] - (has LDP https://folio-snapshot.dev.folio.org/ app) login with `diku_admin` and `admin`.
+
 # Current reports
 
 | Name | Description | Priority | Status |
