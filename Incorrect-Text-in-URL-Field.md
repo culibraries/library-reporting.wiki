@@ -9,3 +9,6 @@ This information would be located in Inventory, in the Instance Record?
 
 **Search string in Sierra:**
 856 z contains "Request"
+
+Tips for running ad hoc reports in LDP:
+https://docs.folio.org/docs/reporting/folio-analytics/#ad-hoc-querying-using-ldp-tables 
