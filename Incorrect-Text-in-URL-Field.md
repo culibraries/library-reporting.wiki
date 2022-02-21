@@ -1,7 +1,6 @@
 Report needed to check for incorrect metadata in URL field.
 
-There are currently no FOLIO Analytics reports or pre-existing SQL queries that we can use. Custom query will need to be built from scratch.
-
+There are currently no FOLIO Analytics reports or pre-existing SQL queries that we can use. May be able to use the LDP app within FOLIO.
 **Stakeholders:**
 Resource Management Pod, Nicole Trujillo, Steve Brown, Erin Block
 
