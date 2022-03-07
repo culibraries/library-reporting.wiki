@@ -11,7 +11,7 @@ To run a report:
 Check the [the current reports page](./current-reports) to see to see if your report exists. If it does, follow the documentation there on how to run it.
 
 If the report doesn't yet exist, you'll need to create one. Here's how to do that:
-1. [Create an issue](./issues) for your report. Without an issue it is likely your report won't be seen by others or get worked on. Consider tagging other interested parties in your issue. Issues are great places to collaborate.
+1. [Create an issue](../issues) for your report. Without an issue it is likely your report won't be seen by others or get worked on. Consider tagging other interested parties in your issue. Issues are great places to collaborate.
 1. Create a [wiki](/wiki) page for your report. Congratulations, your report now exists! Link to the issue you created on the wiki page for the time being. Link to the wiki page from the issue. Feel free to use the wiki page to document your progress or keep notes in case someone else needs to take things up where you left off.
 1. Create an entry for your report in the current reports section of the [wiki home page](/wiki). Set the status to in progress. Give your report a priority. See the [report priority guide](/wiki/report-priority-guide).
 1. Create a one or two sentence description for your report. Put this both on the wiki page for your report and in the issue. Consulting the [report documentation guide](/wiki/report-documentation-guide) may be helpful at this point.
