@@ -9,7 +9,7 @@ A report is "documented" when it has a wiki page. This wiki page should describe
 # Documentation Sections
 
 ## Name
-A short two or three word phrase describing the report. Can be considered the "label" for the report or the title. For example: “Circulation history”. Should be the same as the title for the wiki page and the entry on the Wiki home page.
+A short two or three word phrase describing the report. Can be considered the "label" for the report or the title. For example: “Circulation history”. Should be the same as the title for the wiki page and the entry in the Current Reports table on the wiki home page.
 
 ## Description
 A short one or two sentence description of the purpose of the report and the needs it addresses. For example: “This report provides a summary of the number of items circulated by subject for a given period of time.”
