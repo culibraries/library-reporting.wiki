@@ -4,29 +4,23 @@ This is the central repository for library reporting documentation at CU.
 A report consists of data that helps you in your work. It may come from FOLIO or it may come from other systems. After a report is "run" it may consist of columns and rows of data. But a report, as we define it, also refers to the _documentation for how to generate the report_. These docs will allow others, and maybe even your future self, to run and perhaps contribute to the report's development.
 
 # Running or creating a report
-All new reports should have an issue and a wiki page. All existing reports will have at least a wiki page. Reports that have source code may have both a wiki page and a readme.
+All new reports should at least start with an issue. Reports that are completed should have a wiki page documenting how to work with the report.
 
 To run a report:
 
-Check the [the current reports page](./current-reports) to see to see if your report exists. If it does, follow the documentation there on how to run it.
+Check the [the current reports page](./current-reports) to see to see if your report has one. If it does, follow the documentation there on how to run it.
 
 If the report doesn't yet exist, you'll need to create one. Here's how to do that:
-1. [Create an issue](../issues) for your report. Without an issue it is likely your report won't be seen by others or get worked on. Consider tagging other interested parties in your issue. Issues are great places to collaborate.
-1. Create a wiki page for your report in this wiki. Congratulations, your report now exists! Link to the issue you created on the wiki page for the time being. Link to the wiki page from the issue. Feel free to use the wiki page to document your progress or keep notes in case someone else needs to take things up where you left off.
-1. Create an entry for your report in the current reports section of the [wiki home page](/wiki). Set the status to in progress. Give your report a priority. See the [report priority guide](./report-priority-guide).
-1. Create a one or two sentence description for your report. Put this both on the wiki page for your report and in the issue. Consulting the [report documentation guide](./report-documentation-guide) may be helpful at this point.
+1. [Create an issue](../issues) for your report (first scanning the issues to make sure one doesn't exist yet). Without an issue it is likely your report won't be seen by others or get worked on. Consider tagging other interested parties in your issue. Issues are great places to collaborate.
 1. Figure out the [data sources](./report-data-sources) for your report. There are many ways to get library data, from running a query inside of FOLIO, to creating a SQL query. Document your progress in the wiki page or your issue, whatever seems most appropriate.
 1. Ask for help! If at any point in the process, you're feeling stuck, reach out to the reporting pod on Teams. We'll get you going in the right direction!
-1. Once you've figured out your [data sources](./report-data-sources) and have run your report, finish up the wiki page about your report, consulting the [report documentation guide](./report-documentation-guide).
-1. Finish up the entry for your report in the current reports e [wiki page](./current-reports). Set the status to done.
+1. Once you've figured out your [data sources](./report-data-sources) and have a good idea for how to run your report, create a wiki page about your report, consulting the [report documentation guide](./report-documentation-guide).
+1. Add an entry for your report in the current reports e [wiki page](./current-reports). Set the status to done.
 1. If your report has source code associated with it, open a pull request so that others can take a look at it and it can get merged to the main branch. See below for more on pull requests.
 1. You can now close the issue [issue](../issues) associated with your report.
 
 ## Issue or wiki?
 Issues are good for collaboration. The wiki page is more permanent. Issues ultimately should be closed when the work is complete. Wiki pages hang around forever.
-
-# Current reports
-This wiki is the central location for all documentation of current reports. Check this first to see if your report or something like it already exists or is underway.
 
 # Working with github and git
 Github and git are central to our reporting work. If you need to create or collaborate on a report that has source code associated with it, it is highly recommended that you install and use git on your local machine.
