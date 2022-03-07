@@ -18,9 +18,9 @@ A short one or two sentence description of the purpose of the report and the nee
 How has this report been used in the past? What system was utilized in the past to generate the data for this report. Sierra? Other library systems? What was the query that worked in the historical system?
 
 ## Fields
-Report data consists of data fields (also referred to as columns). This can be a simple bulleted list of the data fields or columns that are be in the report.
+Report data consists of data fields (also referred to as columns). This can be a simple bulleted list of the data fields or columns that are in the report.
 
-Not all reports require that their fields be documented. For example, for reports which may be run inside of FOLIO (an "in-app report") it may be enough to state that the report is available there.
+Not all reports require that their fields be documented however and it is up to the report author to decide what to document. For example, for reports which may be run inside of FOLIO (an "in-app report") it may be enough to state that the report is available there. For SQL reports, it may be enough to provide a link to the report itself.
 
 ## Data source name
 Where the data for the report comes from. A label. Examples include:
