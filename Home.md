@@ -8,7 +8,7 @@ All new reports should have an issue and a wiki page. All existing reports will 
 
 To run a report:
 
-Check the [wiki](./wiki/current-reports) to see to see if your report exists. If it does, follow the documentation there on how to run it.
+Check the [wiki](./current-reports) to see to see if your report exists. If it does, follow the documentation there on how to run it.
 
 If the report doesn't yet exist, you'll need to create one. Here's how to do that:
 1. [Create an issue](/issues) for your report. Without an issue it is likely your report won't be seen by others or get worked on. Consider tagging other interested parties in your issue. Issues are great places to collaborate.
