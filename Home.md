@@ -31,8 +31,8 @@ A lot of the work we need to do involves looking at the functionality that FOLIO
 # Mapping docs
 There are a few documents that you may find helpful when attempting to map reporting needs to resources in FOLIO.
 * **[Sierra vs FOLIO](https://docs.google.com/spreadsheets/d/1cKzZ4nt_vESqxObsnvdmOKdkPb041ZqMtbc2bXEkjmU/edit#gid=0)** - A spreadsheet that provides an overview of our github issues and Sierra search parameters, among other things.
-* **[The FOLIO Schema Parser](https://docs.google.com/spreadsheets/d/1m_Cq_GmZX37gJPEjVWt9eOLXskUjSLUb-8KapWj0SIw/edit#gid=474441456) - Provides a mapping between FOLIO modules, the LDP table name, and the properties available in that table. Crucially, it provides a description of each property.
-* **[Metadb table names](https://docs.google.com/spreadsheets/d/19iP5hnUHqCuGMM5OQKdUWMNCT75ZK3EDa0Vx8LgUZ24/edit#gid=792519514) - The LDP table name, mapped to Metadb table name. No description of each but see above for that.
+* **[The FOLIO Schema Parser](https://docs.google.com/spreadsheets/d/1m_Cq_GmZX37gJPEjVWt9eOLXskUjSLUb-8KapWj0SIw/edit#gid=474441456)** - Provides a mapping between FOLIO modules, the LDP table name, and the properties available in that table. Crucially, it provides a description of each property.
+* **[Metadb table names](https://docs.google.com/spreadsheets/d/19iP5hnUHqCuGMM5OQKdUWMNCT75ZK3EDa0Vx8LgUZ24/edit#gid=792519514)** - The LDP table name, mapped to Metadb table name. No description of each but see above for that.
 * **[CU Holdings/item map](https://docs.google.com/spreadsheets/d/1x-yT87CUJpNErJvbZ0lWREl1CghvyFOfA7jRZzyzBOw/edit)** - From our Sierra to FOLIO data migration work. The mapping is of the source bib MARC field to the FOLIO field.
 
 # Working with github and git
