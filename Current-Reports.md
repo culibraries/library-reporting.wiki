@@ -9,7 +9,8 @@
 |Holdings to OCLC|Gathers any records cataloged within a week period that were not part of a dataload.|P1|In Progress| In App (Query search in Inventory app) or just exporting full Inventory records?)|
 |Incorrect text in URL field.|Query to monitor errors in link metadata|P3|In Progress| In App (Query search in Inventory app)?|
 |Serials Solutions print holdings| Query run on a quarterly basis to send print serial holdings to Serials Solutions.|P3|In Progress|Unknown on whether this report will be needed, given compatibility of FOLIO/EBSCO.
-|Film Expiration Search| How to search 001 and 506 MARC Fields to identify films with expiration dates| P1| In Progress| The 001 field is the HRID in the Instance Record. You can use truncation to search 001 prefixes. We are still exploring how the 506 field can be searched within the same query.| Open Orders Report | Search open orders | TODO | In App Report |
+|Film Expiration Search| How to search 001 and 506 MARC Fields to identify films with expiration dates| P1| In Progress| The 001 field is the HRID in the Instance Record. You can use truncation to search 001 prefixes. We are still exploring how the 506 field can be searched within the same query.| 
+| [Open Orders Report](./Open-Orders-Report) | Search open orders | P1 | TODO | In App Report |
 
 
 
