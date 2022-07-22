@@ -1,7 +1,11 @@
 # Acquisitions
 | Name | Description | Priority | Status | Data Source |
 | --------- | ----------- | --- | --- | --- |
+| [Fund Balance Report](./Fund-Balance-Report) | Review Remaining Fund Balances | P1 | TODO | Custom Report |
+| [ILL Print Purchase on Demand](./ILL-Print-Purchase-on-Demand) | Purchases through the ILL Print Purchase on Demand Program | P1 | TODO | Custom Report|
 | [Open Orders Report](./Open-Orders-Report) | Search open orders | P1 | TODO | In App Report |
+| [Paid Orders](./Paid-Orders) | Review all orders paid in a given time period | P1 | TODO | In App Report | 
+| [Unpaid Serials Report](./Unpaid-Serials-Report) | Review unpaid serials | P1 | TODO | Custom Report |
 
 # Collection Development
 | Name | Description | Priority | Status | Data Source |
@@ -29,7 +33,9 @@
 | Name | Description | Priority | Status | Data Source |
 | --------- | ----------- | --- | --- | --- |
 | [Course Reserves](./Open-Reserves-Titles-List-Report) | A list of course reserves by title. | P1 | In Progress | TODO |
-| [Patrons That Have Items](./Patrons-That-Have-Items-Report) | A list of patrons and the items they have. | P1 |  In Progress | TODO |
+| [Items to Charge Late Fees](./Items-to-Charge-Late-Fees) | Final check of items before charging late fees | P1 | TODO | Custom Query|
+| [Patrons That Have Items](./Patrons-That-Have-Items-Report) | A list of patrons and the items they have. | P1 | TODO | Custom Query |
+| [Overdue Items](./Overdue-items) | Create a list of overdue items | P1 | TODO | Custom Query | 
 
 # Resource Sharing
 | Name | Description | Priority | Status | Data Source |
