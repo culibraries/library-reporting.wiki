@@ -1,3 +1,12 @@
+# Reporting Tracks
+1. [Acquisitions](#Acquisitions)
+2. [Collection Development](#CollectionDevelopment)
+3. [Electronic Resources](#ElectronicResources)
+4. [Holdings Management](#HoldingsManagement)
+5. [Materials Management](#MaterialsManagement)
+6. [Patron Services](#PatronServices)
+7. [Resource Sharing](#ResourceSharing)
+
 # Acquisitions
 | Name | Description | Priority | Status | Data Source |
 | --------- | ----------- | --- | --- | --- |
