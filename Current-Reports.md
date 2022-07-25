@@ -19,6 +19,7 @@
 # Collection Development
 | Name | Description | Priority | Status | Data Source |
 | --------- | ----------- | --- | --- | --- |
+| [Circulation Activity Report](./Circulation-Activity-Report) | View Circulation Activity by Location | P1 | TODO | Custom Report |
 # Electronic Resources
 | Name | Description | Priority | Status | Data Source |
 | --------- | ----------- | --- | --- | --- |
