@@ -30,8 +30,7 @@ You can click on the Action Icons to see Loan Details or User Details. This info
 * There is derived table called [loans_items](https://github.com/folio-org/folio-analytics/blob/main/sql/derived_tables/loans_items.sql) that should also meet most of our needs. 
 
 ## History
-Historically, usage information was pulled in Sierra using Create Lists, or through the Web Management Reports. Copies of web Management Circulation Reports can be found here: 
-See Sierra Web Management Reports: Q:\Circulation\Sierra Web Management Reports 
+Historically, usage information was pulled in Sierra using Create Lists, or through the Web Management Reports. Copies of web Management Circulation Reports can be found on the Q:Drive: **_Q:\Circulation\Sierra Web Management Reports_**
 
 ## How To Run
 Requires tweaking of a custom query. The query should allow the user to filter by location and date range. 
