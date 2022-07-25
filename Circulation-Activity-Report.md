@@ -4,6 +4,9 @@ Circulation Activity Report
 ## Description
 We should be able to pull the number of checkouts, recalls, holds, and renewals by location, patron type, and classification. 
 
+## How To Run
+Once query is set up, instructions on how to run will be placed here. 
+
 ## Fields
 The circulation data can be found in the Circulation Log. When you complete a search in the Circulation Log, you will see the following fields: 
 
@@ -31,6 +34,3 @@ You can click on the Action Icons to see Loan Details or User Details. This info
 
 ## History
 Historically, usage information was pulled in Sierra using Create Lists, or through the Web Management Reports. Copies of web Management Circulation Reports can be found on the Q:Drive: **_Q:\Circulation\Sierra Web Management Reports_**
-
-## How To Run
-Requires tweaking of a custom query. The query should allow the user to filter by location and date range. 
