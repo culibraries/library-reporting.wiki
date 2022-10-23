@@ -32,13 +32,16 @@
 |Serials Solutions print holdings| Query run on a quarterly basis to send print serial holdings to Serials Solutions.|P3|In Progress|Unknown on whether this report will be needed, given compatibility of FOLIO/EBSCO.|
 
 # Holdings Management
-| Name | Description | Priority | Status | Data Source |
-| --------- | ----------- | --- | --- | --- |
-|Holdings to OCLC|Gathers any records cataloged within a week period that were not part of a dataload.|P1|In Progress| In App (Query search in Inventory app) or just exporting full Inventory records?)|
+| Identifier | Name | Description | Priority | Status | Data Source |
+| --------- | --------- | ----------- | --- | --- | --- |
+| | Holdings to OCLC|Gathers any records cataloged within a week period that were not part of a dataload.|P1|In Progress| In App (Query search in Inventory app) or just exporting full Inventory records?)|
 
 # Materials Management
-| Name | Description | Priority | Status | Data Source |
-| --------- | ----------- | --- | --- | --- |
+| Identifier | Name | Description | Priority | Status | Data Source |
+| --------- | --------- | ----------- | --- | --- | --- |
+| MM 001 | [Missing Books Report](./Missing-Books-Report) | This reports produces a list of items in a specific location that have an item status of "missing." | P1 | TODO | Cornell Query | 
+
+
 # Patron Services
 | Name | Description | Priority | Status | Data Source |
 | --------- | ----------- | --- | --- | --- |
