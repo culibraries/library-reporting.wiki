@@ -20,6 +20,7 @@
 | Name | Description | Priority | Status | Data Source |
 | --------- | ----------- | --- | --- | --- |
 | [Circulation Activity Report](./Circulation-Activity-Report) | View Circulation Activity by Location | P1 | TODO | Custom Report |
+| [Item Statistics Report]() | Volume count of all items by material type | P1 | TODO | Custom Report |
 # Electronic Resources
 | Name | Description | Priority | Status | Data Source |
 | --------- | ----------- | --- | --- | --- |
