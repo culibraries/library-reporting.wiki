@@ -30,7 +30,7 @@ You can click on the Action Icons to see Loan Details or User Details. This info
 
 ## Data source name
 * FOLIO Analytics - Cornell University [may have a report](https://github.com/cul-it/cul-folio-analytics/blob/main/canned_reports/CR108/CR108_README) that already meets most of our needs. 
-* There is derived table called [loans_items](https://github.com/folio-org/folio-analytics/blob/main/sql/derived_tables/loans_items.sql) that should also meet most of our needs. 
+* There is derived table called [loans_items](https://github.com/folio-org/folio-analytics/blob/main/sql/derived_tables/loans_items.sql) that should also meet most of our needs. We would need to port this for MetaDB.
 
 ## History
 Historically, usage information was pulled in Sierra using Create Lists, or through the Web Management Reports. Copies of web Management Circulation Reports can be found on the Q:Drive: **_Q:\Circulation\Sierra Web Management Reports_**
