@@ -1,102 +1,24 @@
-This is the central repository for library reporting documentation at CU.
+This is the central repository for CU Boulder's FOLIO reporting queries that run on the Library Data Platform (LDP).  Reports are database queries written in SQL that can be used to extract data from MetaDB.
 
-# What is a report?
-A report consists of data that helps you in your work. It may come from FOLIO or it may come from other systems. After a report is "run" it may consist of columns and rows of data. But a report, as we define it, also refers to the _documentation for how to generate the report_. These docs will allow others, and maybe even your future self, to run and perhaps contribute to the report's development.
+# File Organization - Where to find reports
+The top folder containing all the MetaDB report queries is [metadb/report_queries/](https://github.com/culibraries/library-reporting/blob/main/metadb/report_queries/). 
 
-# Running or creating a report
-All new reports should at least start with an issue. Reports that are completed should have a wiki page documenting how to work with the report.
+Within the top folder ***metadb/report_queries/***, reports are divided into tracks (ie: acquisitions, patron_services, etc).  Each track holds a number of reports named after the track abbreviation and a number.  For example *PS100* for the report query numbered 100 in the Patron Services track.
 
-To run a report:
+Each report has two files:
+* An sql file containing the report's SQL query.
+* A README file containing information about the report.
 
-Check the [the current reports page](./current-reports) to see to see if your report has one. If it does, follow the documentation there on how to run it.
+Templates for these two files can be found in the [example-report folder](https://github.com/culibraries/library-reporting/tree/main/example-report).
 
-If the report doesn't yet exist, you'll need to create one. Here's how to do that:
-1. [Create an issue](../issues) for your report (first scanning the issues to make sure one doesn't exist yet). Without an issue it is likely your report won't be seen by others or get worked on. Consider tagging other interested parties in your issue. Issues are great places to collaborate.
-1. Figure out the [data sources](./report-data-sources) for your report. There are many ways to get library data, from running a query inside of FOLIO, to creating a SQL query. Document your progress in the wiki page or your issue, whatever seems most appropriate.
-1. Ask for help! If at any point in the process, you're feeling stuck, reach out to the reporting pod on Teams. We'll get you going in the right direction!
-1. Once you've figured out your [data sources](./report-data-sources) and have a good idea for how to run your report, create a wiki page about your report, consulting the [report documentation guide](./report-documentation-guide).
-1. Add an entry for your report in the current reports e [wiki page](./current-reports). Set the status to done.
-1. If your report has source code associated with it, open a pull request so that others can take a look at it and it can get merged to the main branch. See below for more on pull requests.
-1. You can now close the issue [issue](../issues) associated with your report.
+A Table of Contents linking to each report is provided in [metadb/report_queries/README.md](https://github.com/culibraries/library-reporting/blob/main/metadb/report_queries/README.md).
 
-## Issue or wiki?
-Issues are good for collaboration. The wiki page is more permanent. Issues ultimately should be closed when the work is complete. Wiki pages hang around forever.
+# Utilizing FOLIO LDP Community Contributions
+The FOLIO LDP community has a similar repository containing Report queries called [FOLIO Analytics](https://github.com/folio-org/folio-analytics).  FOLIO Analytics may be used as a starting point for CU Boulder's own Report queries.
 
-# Exploring FOLIO
-A lot of the work we need to do involves looking at the functionality that FOLIO has available. There are several ways to do this:
-* [Our FOLIO instance](https://folio.colorado.edu/) - (doesn't yet have LDP) but will have a lot of the mappings between Sierra and FOLIO as data migration goes forward.
-* [The FOLIO snapshot](https://folio-snapshot.dev.folio.org) - (has the LDP app) login with `diku_admin` and `admin`.
-* The [FOLIO Analytics](https://github.com/folio-org/folio-analytics) - When the above two options don't work we need to create SQL queries.
-
-# Mapping docs
 There are a few documents that you may find helpful when attempting to map reporting needs to resources in FOLIO.
 * **[Sierra vs FOLIO](https://docs.google.com/spreadsheets/d/1cKzZ4nt_vESqxObsnvdmOKdkPb041ZqMtbc2bXEkjmU/edit#gid=0)** - A spreadsheet that provides an overview of our github issues and Sierra search parameters, among other things.
 * **[The FOLIO Schema Parser](https://docs.google.com/spreadsheets/d/1m_Cq_GmZX37gJPEjVWt9eOLXskUjSLUb-8KapWj0SIw/edit#gid=474441456)** - Provides a mapping between FOLIO modules, the LDP table name, and the properties available in that table. Crucially, it provides a description of each property.
 * **[Metadb table names](https://docs.google.com/spreadsheets/d/19iP5hnUHqCuGMM5OQKdUWMNCT75ZK3EDa0Vx8LgUZ24/edit#gid=792519514)** - The LDP table name, mapped to Metadb table name. No description of each but see above for that.
 * **[CU Holdings/item map](https://docs.google.com/spreadsheets/d/1x-yT87CUJpNErJvbZ0lWREl1CghvyFOfA7jRZzyzBOw/edit)** - From our Sierra to FOLIO data migration work. The mapping is of the source bib MARC field to the FOLIO field.
 * **[General help on mapping MARC in FOLIO](https://wiki.folio.org/display/FOLIOtips/MARC+Mappings+Information)**
-
-# Working with github and git
-Github and git are central to our reporting work. If you need to create or collaborate on a report that has source code associated with it, it is highly recommended that you install and use git on your local machine.
-
-## Installing git
-Install git following the instructions [here](https://github.com/git-guides/install-git).
-
-Clone this repo, make a branch for your work, add some stuff, and push. Here's how.
-
-```sh
-# Clone this repo.
-git clone https://github.com/culibraries/library-reporting.git
-cd library-reporting
-# Create a branch.
-git checkout -b issue-1-add-readme-file-etc
-# Make some files. You can do this any way you like. Here is one way:
-mkdir my-report-name
-touch my-report-name/README.md
-# Add your changes to the git index. You do this before any commit.
-# The period says add all.
-git add .
-# Now do your commit.
-git commit -m "Adding files"
-# Push them.
-git push --set-upstream origin issue-1-add-sections-to-readme-github
-```
-
-That last bit says "push this branch to the remote repository" (the upstream origin part).
-
-Afterwords you can continue to push using the simpler `git push`. It will remember where you're pushing to.
-
-The [git guides](https://github.com/git-guides) are super helpful for more documentation if that's your thing.
-
-## Authenticating to github from the command line
-You don't need to be logged into github to `clone` and `pull`. But you do need to be logged in to `push`. Creating a personal access token is the way to log in. Once you have done so, you use it like a password. Also make sure to protect it like one too!
-
-To create a personal access token:
-1. Follow the instructions [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).
-2. Copy the token to your clipboard.
-3. When prompted to login (when you push for example) enter your github username for username, and then the personal access token for your password. Instructions [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token#using-a-token-on-the-command-line).
-
-To find your github username, login to github and navigate to your profile. This is also where you create the personal access token.
-
-## Branches and issues
-Ideally a branch will be tied to an issue through its name. If you're creating a branch without an issue, [create an issue](../issues) for it first.
-
-Give your issue a title. Something like "Create items lost in transit report" is an example. This can be used in your branch name like this: `issue-10-create-items-lost-in-transit-report`. That way anyone glancing at the branch can easily locate the issue.
-
-## Pull requests
-Once you've got some work that you'd like to make permanent, you're ready to make a _pull request_. A pull request says to collaborators "Hey I think this is ready. Can you take a look?"
-
-To make a pull request:
-1. Look for your latest commit on your branch.
-2. Click on the **Compare & Pull Request** button.
-3. Collaborate on the PR.
-4. Once one of your collaborators approves it you can hit **Squash and Merge**.
-5. Delete your branch using the **Delete Branch** button.
-
-Squashing is almost always good at this stage, because it combines all of your commits into one, making the history much easier to follow.
-
-On your local machine, remember to checkout main by doing `checkout main` and then pull your (and other's changes) by doing `git pull`.
-
-If you haven't done a pull request before (don't worry it's easy) you can always ask someone who has to show you the ropes.
-
-See [markdown guide](https://www.markdownguide.org/) to get to know markdown.
