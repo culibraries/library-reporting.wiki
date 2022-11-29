@@ -28,4 +28,4 @@ Developers will wish to create *feature* branches off of the *develop* branch to
 
 
 # Project Page
-This repo makes good use of the GitHub Project page.  As reports are being developed, report development information grouped [By Track](https://github.com/orgs/culibraries/projects/22/views/4) has useful information on each report being developed.
+This repo makes good use of the GitHub Project page.  As reports are actively being developed, report development information grouped [By Track](https://github.com/orgs/culibraries/projects/22/views/4) is a helpful page to watch.
